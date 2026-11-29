@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الذكاء الاصطناعي: التطور والحدود</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f8;--ink:#16202e;--mute:#5a6678;--teal:#0e7c86;--soft:#dcebee;--line:#cfd8df;--warn:#a8480f;--warnbg:#fbeee3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo','Segoe UI',Tahoma,sans-serif;line-height:1.9;font-size:18px}
+header{background:var(--ink);color:#fff}
+.bar{max-width:980px;margin:auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.brand{font-weight:700;margin-inline-end:auto}
+nav a{color:#c9d6e2;text-decoration:none;padding:4px 2px;font-size:16px}
+nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
+nav a[aria-current]{color:#fff;border-bottom:2px solid #5fd0d9}
+main{max-width:980px;margin:auto;padding:36px 20px 56px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.4;margin:0 0 12px}
+h2{font-size:24px;margin:34px 0 8px}
+p{max-width:68ch}
+.lead{font-size:20px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px}
+.box{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 20px}
+.box h3{margin:0 0 4px;font-size:20px}
+.box p{margin:0;color:var(--mute);font-size:17px}
+a.box{text-decoration:none;color:inherit;display:block}
+a.box:hover,a.box:focus-visible{border-color:var(--teal);outline:2px solid var(--teal)}
+.tl{list-style:none;margin:28px 0 0;padding:0;border-inline-start:3px solid var(--teal)}
+.tl li{position:relative;padding:0 24px 22px 0;padding-inline:24px 0}
+.tl li::before{content:"";position:absolute;inset-inline-start:-10px;top:12px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--teal)}
+.tl b{font-size:22px;color:var(--teal)}
+.tl span{display:block}
+.limit{background:var(--warnbg);border-inline-start:4px solid var(--warn);padding:12px 18px;margin:14px 0;border-radius:4px}
+.limit b{color:var(--warn)}
+.note{background:var(--soft);padding:14px 18px;border-radius:6px;margin-top:28px}
+ul.plain{padding-inline-start:22px}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--mute);padding:18px;font-size:15px}
+html{-webkit-text-size-adjust:100%}
+.src{padding-inline-start:26px}
+.src li{margin-bottom:16px}
+.cite{text-align:left;font-size:16px;line-height:1.6;overflow-wrap:anywhere}
+.cite a{color:var(--teal);word-break:break-all}
+.used{color:var(--mute);font-size:15px;margin-top:2px}
+p,li,.box,.limit,.note{overflow-wrap:anywhere}
+@media(max-width:640px){
+ body{font-size:17px;line-height:1.8}
+ .bar{padding:10px 14px;gap:6px}
+ .brand{width:100%;font-size:16px}
+ nav{display:flex;gap:16px;width:100%;overflow-x:auto;white-space:nowrap;padding:2px 0 6px;-webkit-overflow-scrolling:touch}
+ nav a{font-size:15px;flex:none}
+ main{padding:22px 14px 40px}
+ h2{font-size:21px;margin-top:26px}
+ .lead{font-size:18px}
+ .grid{grid-template-columns:1fr;gap:12px}
+ .box{padding:14px 16px}
+ .tl li{padding-inline:20px 0}
+}
+
+.view[hidden]{display:none}
+</style>
+</head>
+<body>
+<header><div class="bar"><span class="brand">الذكاء الاصطناعي: التطور والحدود</span><nav id="nav"><a href="#home">الرئيسية</a><a href="#history">تاريخ التطور</a><a href="#techniques">التقنيات</a><a href="#capabilities">ما يقدر عليه</a><a href="#limits">حدود القدرات</a><a href="#sources">الفريق والمصادر</a></nav></div></header>
+<main><section id="home" class="view">
+<h1>تطور تقنيات الذكاء الاصطناعي وحدود قدراتها</h1>
+<p class="lead">الذكاء الاصطناعي هو برامج تتعلم من البيانات وتؤدي مهامًا كان الناس يظنون أن الإنسان وحده يقدر عليها، مثل فهم الصور والترجمة وكتابة النصوص. في هذا الموقع نتتبع كيف وصل الذكاء الاصطناعي إلى ما هو عليه، وماذا يقدر عليه اليوم، وأين يتوقف.</p>
+<div class="grid">
+ <a class="box" href="#history"><h3>تاريخ التطور</h3><p>من فكرة آلة تفكر عام ١٩٥٠ إلى ChatGPT.</p></a>
+ <a class="box" href="#techniques"><h3>التقنيات</h3><p>تعلم الآلة، والتعلم العميق، والنماذج اللغوية.</p></a>
+ <a class="box" href="#capabilities"><h3>ما يقدر عليه</h3><p>أمثلة حقيقية على مهام ينجح فيها.</p></a>
+ <a class="box" href="#limits"><h3>حدود القدرات</h3><p>أين يخطئ ولماذا لا يمكن الاعتماد عليه وحده.</p></a>
+ <a class="box" href="#sources"><h3>الفريق والمصادر</h3><p>من أعدّ البحث وأين وجدنا المعلومات.</p></a>
+</div>
+</section><section id="history" class="view">
+<h1>تاريخ تطور الذكاء الاصطناعي</h1>
+<p class="lead">لم يظهر الذكاء الاصطناعي فجأة. هذه أهم المحطات في رحلته.</p>
+<ol class="tl">
+ <li><b>١٩٥٠</b><span>العالم البريطاني آلان تورينج يكتب بحثًا يسأل فيه: هل تستطيع الآلة أن تفكر؟ ويقترح اختبارًا يعرف اليوم باسم اختبار تورينج.</span></li>
+ <li><b>١٩٥٦</b><span>عُقدت ورشة عمل علمية بجامعة دارتموث الأمريكية، وتُعد بداية الذكاء الاصطناعي كمجال علمي. وقد ظهر مصطلح «الذكاء الاصطناعي» لأول مرة في المقترح الذي كُتب لها عام ١٩٥٥.</span></li>
+ <li><b>١٩٩٧</b><span>الحاسوب Deep Blue من شركة IBM يهزم بطل العالم في الشطرنج جاري كاسباروف.</span></li>
+ <li><b>٢٠١٢</b><span>شبكة عصبية اسمها AlexNet تتفوق بفارق كبير في مسابقة التعرف على الصور، وهنا بدأ عصر التعلم العميق.</span></li>
+ <li><b>٢٠١٦</b><span>برنامج AlphaGo يهزم بطل العالم في لعبة «جو» الصعبة جدًا.</span></li>
+ <li><b>٢٠١٧</b><span>باحثو جوجل ينشرون بحث «Attention Is All You Need» الذي قدّم بنية Transformer، وهي الأساس الذي بُنيت عليه النماذج اللغوية الحديثة.</span></li>
+ <li><b>٢٠٢٢</b><span>إطلاق ChatGPT للجمهور، فصار الذكاء الاصطناعي في متناول أي شخص يملك هاتفًا.</span></li>
+</ol>
+</section><section id="techniques" class="view">
+<h1>التقنيات وراء الذكاء الاصطناعي</h1>
+<p class="lead">ثلاث أفكار متتابعة، كل واحدة بُنيت على التي قبلها.</p>
+<div class="grid">
+ <div class="box"><h3>تعلم الآلة</h3><p>بدل أن نكتب للبرنامج كل القواعد، نعطيه أمثلة كثيرة فيكتشف القواعد بنفسه. مثال: نعرض عليه آلاف الرسائل المعروف أنها مزعجة ليتعلم تمييزها.</p></div>
+ <div class="box"><h3>التعلم العميق</h3><p>نوع من تعلم الآلة يستخدم شبكات عصبية اصطناعية من طبقات كثيرة، مستوحاة بشكل مبسط من طريقة عمل الدماغ. هو سبب نجاح التعرف على الصور والأصوات.</p></div>
+ <div class="box"><h3>النماذج اللغوية الكبيرة</h3><p>شبكات عصبية ضخمة تدربت على كميات هائلة من النصوص لتتوقع الكلمة التالية، ومن هنا تستطيع كتابة نصوص والإجابة عن الأسئلة. ChatGPT مثال عليها.</p></div>
+</div>
+<div class="note">الفكرة المشتركة: الذكاء الاصطناعي الحديث يتعلم من <b>البيانات</b>، وجودة ما يتعلمه تتوقف على جودة هذه البيانات وكميتها.</div>
+</section><section id="capabilities" class="view">
+<h1>ما الذي يقدر عليه الذكاء الاصطناعي اليوم؟</h1>
+<p class="lead">ينجح غالبًا في المهام التي فيها أنماط كثيرة متكررة يمكن التعلم منها.</p>
+<div class="grid">
+ <div class="box"><h3>فهم الصور</h3><p>التعرف على الوجوه والأشياء، ومساعدة الأطباء في قراءة صور الأشعة.</p></div>
+ <div class="box"><h3>الكلام واللغة</h3><p>الترجمة الفورية، وتحويل الكلام إلى نص، والمساعدات الصوتية.</p></div>
+ <div class="box"><h3>كتابة وتلخيص</h3><p>صياغة نصوص، وتلخيص مقالات، وشرح الأفكار، وكتابة أكواد برمجية.</p></div>
+ <div class="box"><h3>التوصية</h3><p>اقتراح فيديوهات وأغانٍ ومنتجات تناسب اهتمامك.</p></div>
+ <div class="box"><h3>الألعاب والتخطيط</h3><p>التفوق على البشر في الشطرنج و«جو» وألعاب كثيرة.</p></div>
+ <div class="box"><h3>السرعة</h3><p>معالجة كميات من البيانات في ثوانٍ تحتاج من الإنسان أيامًا.</p></div>
+</div>
+</section><section id="limits" class="view">
+<h1>حدود قدرات الذكاء الاصطناعي</h1>
+<p class="lead">رغم الإنجازات، له حدود واضحة يجب أن نعرفها قبل أن نثق في إجاباته.</p>
+<div class="limit"><b>يخطئ بثقة.</b> قد يعطي معلومة غير صحيحة بأسلوب مقنع جدًا، ويسمى هذا «الهلوسة». لذلك لا بد من مراجعة أي معلومة مهمة من مصدر موثوق.</div>
+<div class="limit"><b>لا يفهم كما يفهم الإنسان.</b> هو يتعرف على أنماط في البيانات، ولا يملك خبرة بالعالم ولا مشاعر ولا وعيًا. وقد يفشل في أسئلة بسيطة تحتاج إلى فهم عام للحياة.</div>
+<div class="limit"><b>يتأثر ببيانات التدريب.</b> إذا كانت البيانات ناقصة أو فيها تحيز، فستظهر هذه العيوب في نتائجه.</div>
+<div class="limit"><b>معرفته لها تاريخ.</b> يتوقف ما تعلمه عند وقت معين، وقد لا يعرف أحدث الأخبار إلا إذا كان متصلًا بمصدر حديث.</div>
+<div class="limit"><b>يحتاج موارد كبيرة.</b> تدريب النماذج الكبيرة يتطلب حواسيب قوية وكهرباء كثيرة وبيانات ضخمة.</div>
+<div class="limit"><b>يصعب تفسير قراره.</b> في كثير من الأحيان لا نستطيع شرح لماذا أعطى الشبكة العصبية هذه النتيجة تحديدًا.</div>
+<div class="note"><b>الخلاصة:</b> الذكاء الاصطناعي أداة قوية تساعدنا، لكنه لا يغني عن تفكير الإنسان ومراجعته.</div>
+</section><section id="sources" class="view">
+<h1>الفريق والمصادر</h1>
+<h2>فريق العمل</h2>
+<ul class="plain">
+ <li>التيم ليدر: <b>بيشوي كرم</b></li>
+ <li>الأعضاء: <b>مينا بخيت، فادي وائل، سيف أحمد، كيرلس ملاك</b></li>
+</ul>
+<h2>المصادر</h2>
+<p>هذه المصادر الأصلية للمعلومات والتواريخ المذكورة في الموقع (أبحاث علمية ومواقع الجهات المعنية). تاريخ الاطلاع: ٢٩ نوفمبر ٢٠٢٦.</p>
+<ol class="src">
+ <li><div class="cite" dir="ltr">Turing, A. M. (1950). Computing Machinery and Intelligence. Mind, 59(236), 433–460.</div><div class="used">الموقع: JSTOR (مجلة Mind). استخدمناه في: صفحة تاريخ التطور (عام ١٩٥٠ واختبار تورينج)</div></li>
+ <li><div class="cite" dir="ltr">McCarthy, J., Minsky, M. L., Rochester, N., & Shannon, C. E. (2006). A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence, August 31, 1955. AI Magazine, 27(4).</div><div class="used">الموقع: AAAI (مجلة AI Magazine). استخدمناه في: صفحة تاريخ التطور (ورشة دارتموث ومصطلح الذكاء الاصطناعي)</div></li>
+ <li><div class="cite" dir="ltr">IBM. Deep Blue. IBM History.</div><div class="used">الموقع: IBM History (موقع شركة IBM). استخدمناه في: صفحة تاريخ التطور (فوز Deep Blue على كاسباروف عام ١٩٩٧)</div></li>
+ <li><div class="cite" dir="ltr">Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). ImageNet Classification with Deep Convolutional Neural Networks. Advances in Neural Information Processing Systems 25 (NIPS 2012).</div><div class="used">الموقع: NeurIPS Proceedings. استخدمناه في: صفحتا تاريخ التطور والتقنيات (AlexNet والتعلم العميق)</div></li>
+ <li><div class="cite" dir="ltr">Silver, D., et al. (2016). Mastering the game of Go with deep neural networks and tree search. Nature, 529, 484–489.</div><div class="used">الموقع: Nature. استخدمناه في: صفحة تاريخ التطور (AlphaGo)</div></li>
+ <li><div class="cite" dir="ltr">Chouard, T. (2016). The Go Files: AI computer wraps up 4-1 victory against human champion. Nature.</div><div class="used">الموقع: Nature. استخدمناه في: صفحة تاريخ التطور (فوز AlphaGo على لي سيدول ٤-١)</div></li>
+ <li><div class="cite" dir="ltr">Vaswani, A., et al. (2017). Attention Is All You Need. Advances in Neural Information Processing Systems 30 (NIPS 2017).</div><div class="used">الموقع: arXiv. استخدمناه في: صفحتا تاريخ التطور والتقنيات (بنية Transformer)</div></li>
+ <li><div class="cite" dir="ltr">HISTORY.com Editors. (2022). ChatGPT, the generative AI chatbot, is released. HISTORY, A&E Television Networks.</div><div class="used">الموقع: HISTORY.com. استخدمناه في: صفحة تاريخ التطور (ظهور ChatGPT للجمهور في ٣٠ نوفمبر ٢٠٢٢)</div></li>
+ <li><div class="cite" dir="ltr">Ji, Z., et al. (2023). Survey of Hallucination in Natural Language Generation. ACM Computing Surveys, 55(12), 1–38.</div><div class="used">الموقع: ACM Computing Surveys. استخدمناه في: صفحة حدود القدرات (الهلوسة)</div></li>
+</ol>
+<div class="note">المعلومات العامة في صفحات التقنيات والقدرات وحدود القدرات (تعلم الآلة، الانحياز، استهلاك الموارد) هي شرح مبسط من فهمنا للموضوع، والمصادر أعلاه تدعم التواريخ والأحداث والأبحاث المذكورة.</div>
+</section></main>
+<footer>مشروع بحث علمي في البرمجة والذكاء الاصطناعي</footer>
+<script>
+(function(){
+  var views=[].slice.call(document.querySelectorAll('.view'));
+  var links=[].slice.call(document.querySelectorAll('#nav a'));
+  function show(){
+    var id=(location.hash||'#home').slice(1);
+    if(!views.some(function(v){return v.id===id})) id='home';
+    views.forEach(function(v){v.hidden=(v.id!==id)});
+    links.forEach(function(a){
+      if(a.getAttribute('href')==='#'+id) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+    });
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show);
+  show();
+})();
+</script>
+</body>
+</html>
